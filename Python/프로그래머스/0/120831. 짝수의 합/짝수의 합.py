@@ -1,3 +1,10 @@
 def solution(n):
-    # 2부터 n까지 짝수만 더합니다.
-    return sum(range(2, n + 1, 2))
+    answer = 0  # 합계를 0에서 시작
+
+    # 1부터 n까지 하나씩 확인
+    for number in range(1, n + 1):
+        # 2로 나눈 나머지가 0이면 짝수
+        if number % 2 == 0:
+            answer = answer + number
+
+    return answer  # 모든 짝수를 더한 결과
